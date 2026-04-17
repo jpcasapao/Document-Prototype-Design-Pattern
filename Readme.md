@@ -14,3 +14,5 @@ Opening Spreadsheet Document: sales_data_q1.xlsx (1000 rows, 20 columns)
 Type: Spreadsheet, Name: sales_data_q1.xlsx, Rows: 1000, Columns: 20
 
 Opening PDF Document: summary_report.pdf by Acme Corp (30 pages)
+
+UML Diagram: <img width="677" height="378" alt="image" src="https://github.com/user-attachments/assets/1b1a1565-13f1-48c3-996f-5dab488dc2f1" />
