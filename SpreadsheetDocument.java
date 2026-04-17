@@ -4,7 +4,7 @@ class SpreadsheetDocument implements Document {
     private int columnCount;
 
     public SpreadsheetDocument() {
-        System.out.println("Creating a Spreadsheet Document prototype. ///Executed in the constructor");
+        System.out.println("Creating a Spreadsheet Document prototype.");
     }
 
     public SpreadsheetDocument(String spreadsheetName, int rowCount, int columnCount) {

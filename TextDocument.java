@@ -4,7 +4,7 @@ class TextDocument implements Document {
     private int wordCount;
 
     public TextDocument() {
-        System.out.println("Creating a Text Document prototype. //Executed in the constructor");
+        System.out.println("Creating a Text Document prototype.");
     }
 
     public TextDocument(String filePath, String encoding, int wordCount) {

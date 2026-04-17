@@ -4,7 +4,7 @@ class PdfDocument implements Document {
     private int pageCount;
 
     public PdfDocument() {
-        System.out.println("Creating a PDF Document prototype. //Executed in the constructor");
+        System.out.println("Creating a PDF Document prototype.");
     }
 
     public PdfDocument(String fileName, String author, int pageCount) {
